@@ -40,8 +40,7 @@
 - `Gaps`
   - :white_check_mark: Gap.ToFocused.OnTrack
 - `Positions`
-  - :white_check_mark: Position.Overall
-  - :white_check_mark: Position.Class
+  - :white_check_mark: Position.Dynamic
 - `Pit information`
   - :white_check_mark: Pit.IsIn
 - `Other`
