@@ -1,24 +1,27 @@
+# default leaderboard settings
+
 **SimHub** -> **DynLeaderboard** side tab -> **Dynamic leaderboards** tab
 
-## dynamic leaderboards
-- `Add new leaderboard`
-- (re)name it `gaps`
+leaderboard name `gaps`
 
 ## leaderboard rotation
 
- check any relative leaderboard you want
 - :white_check_mark: RelativeOnTrack
-- :ballot_box_with_check: RelativeOverall
+- :white_check_mark: RelativeOverall
+- :white_check_mark: PartialRelativeClass
 - :ballot_box_with_check: RelativeClass
 - :ballot_box_with_check: PartialRelativeOverall
-- :ballot_box_with_check: PartialRelativeClass
+
+any relative leaderboard will work
 
 ## number of positions
 - overall leaderboards: 7
 - relative leaderboards: 3
 - partial relative leaderboards : top 2, relative 2
 
-## properties for each car
+## properties used by leaderboard
+
+### properties for each car
 - `Car information`
   - :white_check_mark: Car.Number
   - :white_check_mark: Car.Class
@@ -50,9 +53,6 @@
   - :white_check_mark: IsClassBestLapCar
   - :white_check_mark: RelativeOnTrackLapDiff
 
-## properties for each driver
+### properties for each driver
 - `Names`
   - :white_check_mark: InitialPlusLastName
-
-*:white_check_mark: - required  
-*:ballot_box_with_check: - optional
