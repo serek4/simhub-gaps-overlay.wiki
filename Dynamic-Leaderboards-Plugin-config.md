@@ -42,6 +42,7 @@ any relative leaderboard will work
   - :white_check_mark: Laps.Last.Delta.ToFocusedLast
 - `Gaps`
   - :white_check_mark: Gap.ToFocused.OnTrack
+  - :white_check_mark: Gap.Dynamic.ToFocused
 - `Positions`
   - :white_check_mark: Position.Dynamic
 - `Pit information`
