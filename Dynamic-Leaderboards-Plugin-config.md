@@ -6,9 +6,10 @@ leaderboard name `gaps`
 
 ## leaderboard rotation
 
-- :white_check_mark: RelativeOnTrack
+- :white_check_mark: RelativeOnTrackWoPit
 - :white_check_mark: RelativeOverall
 - :white_check_mark: PartialRelativeClass
+- :ballot_box_with_check: RelativeOnTrack
 - :ballot_box_with_check: RelativeClass
 - :ballot_box_with_check: PartialRelativeOverall
 
@@ -32,14 +33,17 @@ any relative leaderboard will work
   - :white_check_mark: Laps.Last.Time
   - :white_check_mark: Laps.Last.S1/2/3
   - :white_check_mark: Laps.Best.Time
+  - :white_check_mark: Laps.Best.S1/2/3
   - :white_check_mark: BestS1/2/3
+  - :white_check_mark: Laps.Current.IsValid
+  - :white_check_mark: Laps.Current.IsOutLap
 - `Best to best`
   - :white_check_mark: Laps.Best.Delta.ToClassBest
   - :white_check_mark: Laps.Best.Delta.Dynamic.ToFocusedBest
 - `Last to best`
   - :white_check_mark: Laps.Last.Delta.ToClassBest
 - `Last to last`
-  - :white_check_mark: Laps.Last.Delta.ToFocusedLast
+  - :white_check_mark: Laps.Last.Delta.Dynamic.ToFocusedLast
 - `Gaps`
   - :white_check_mark: Gap.ToFocused.OnTrack
   - :white_check_mark: Gap.Dynamic.ToFocused
