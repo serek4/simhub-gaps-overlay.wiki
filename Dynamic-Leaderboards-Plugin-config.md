@@ -1,4 +1,4 @@
-# default leaderboard settings
+# default leaderboard settings (v1.2.2+)
 
 **SimHub** -> **DynLeaderboard** side tab -> **Dynamic leaderboards** tab
 
@@ -25,6 +25,7 @@ any relative leaderboard will work
 ### properties for each car
 - `Car information`
   - :white_check_mark: Car.Number
+  - :white_check_mark: Car.Manufacturer
   - :white_check_mark: Car.Class
   - :white_check_mark: Car.Class.Color
   - :white_check_mark: Team.CupCategory.Color

@@ -1,1 +1,1 @@
-Welcome to the simhub-gaps-overlay wiki!
+# [Dynamic Leaderboards plugin config](Dynamic-Leaderboards-Plugin-config)
