@@ -1,4 +1,4 @@
-# default leaderboard settings (v1.2.2+)
+# default leaderboard settings (v1.4.0+)
 
 **SimHub** -> **DynLeaderboard** side tab -> **Dynamic leaderboards** tab
 
@@ -12,6 +12,8 @@ leaderboard name `gaps`
 - :ballot_box_with_check: RelativeOnTrack
 - :ballot_box_with_check: RelativeClass
 - :ballot_box_with_check: PartialRelativeOverall
+- :ballot_box_with_check: RelativeCup
+- :ballot_box_with_check: PartialRelativeCup
 
 any relative leaderboard will work
 
@@ -57,6 +59,7 @@ any relative leaderboard will work
   - :white_check_mark: IsFocused
   - :white_check_mark: IsOverallBestLapCar
   - :white_check_mark: IsClassBestLapCar
+  - :white_check_mark: IsCupBestLapCar
   - :white_check_mark: RelativeOnTrackLapDiff
 
 ### properties for each driver
